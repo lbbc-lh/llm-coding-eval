@@ -1,0 +1,8 @@
+.DS_Store
+.cache/
+.pytest_cache/
+results/*.sqlite
+results/*.db
+src/**/*.pyc
+tests/**/*.pyc
+**/__pycache__/
